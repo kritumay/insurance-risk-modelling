@@ -121,6 +121,6 @@ aggregation functions — are the analytical core, in `vba/functions.bas`.
 ---
 
 **Kritumay Hasija** — MSc Insurance & Risk Management.
-[LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/kritumay-hasija/)) *(add your link)*
+[LinkedIn](https://www.linkedin.com/in/kritumay-hasija/)
 
 *The claims data is synthetic coursework data.*
